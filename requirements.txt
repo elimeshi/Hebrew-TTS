@@ -1,0 +1,13 @@
+torch
+torchaudio
+torchcodec
+google-auth
+google-cloud-texttospeech
+dicta-onnx
+librosa
+safetensors
+transformers==4.46.3
+s3tokenizer
+conformer
+diffusers
+ffmpeg
