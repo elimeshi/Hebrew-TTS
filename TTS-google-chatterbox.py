@@ -51,7 +51,7 @@ def clone_voice(model, audio_file, voice_audio_file, output_path):
 def main(csv, voice_file, output_path):
     items = pd.read_csv(csv)
     model = prepare_cloning_model()
-    for row in items.itertuples(index=False, name=None):
+    for row in items.itertuples(index=False):
         text, file_name = row
         file_name += '.mp3'
         synthesize_hebrew(text, file_name)

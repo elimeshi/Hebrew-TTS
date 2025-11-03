@@ -33,7 +33,7 @@ def clone_voice(model, text, file_name, voice_audio_file, output_path):
 def main(csv, voice_file, output_path):
     items = pd.read_csv(csv)
     model = prepare_cloning_model()
-    for row in items.itertuples(index=False, name=None):
+    for row in items.itertuples(index=False):
         text, file_name = row
         clone_voice(model, text, file_name, voice_file, output_path)
 
